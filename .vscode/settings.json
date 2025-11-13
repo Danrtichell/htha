@@ -1,0 +1,71 @@
+{
+  "cSpell.words": [],
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "search.exclude": {
+    "package-lock.json": true,
+    "pnpm-lock.yaml": true
+  },
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": ["source.addMissingImports", "source.fixAll.eslint"],
+  "typescript.tsdk": "node_modules/typescript/lib", // Use the workspace version of TypeScript
+  "typescript.PromptUseWorkspaceTsdk": true, // For security reasons it's require that users opt into using the workspace version of typescript
+  "typescript.preferences.preferTypeOnlyAutoImports": true, // Prefer type-only imports
+  "jest.runMode": {
+    "type": "on-save",
+    "testFileOnly": true,
+    "coverage": true
+  }, // Configure Jest extension
+  // Multiple language settings for json and jsonc files
+  "[json][jsonc][yaml]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.ignorePath": ".gitignore", // Don't run prettier for files listed in .gitignore
+  "i18n-ally.keystyle": "nested",
+  "files.associations": {
+    "*.env": "dotenv"
+  },
+  "[dotenv]": {
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false
+  },
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#1ccad3",
+    "activityBar.background": "#1ccad3",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#c51abd",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "commandCenter.border": "#e7e7e799",
+    "sash.hoverBorder": "#1ccad3",
+    "statusBar.background": "#169fa6",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBarItem.hoverBackground": "#1ccad3",
+    "statusBarItem.remoteBackground": "#169fa6",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "titleBar.activeBackground": "#169fa6",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#169fa699",
+    "titleBar.inactiveForeground": "#e7e7e799"
+  },
+  "peacock.color": "#169fa6",
+  "shellformat.effectLanguages": [
+    "shellscript",
+    "dockerfile",
+    "hosts",
+    "jvmoptions",
+    "ignore",
+    "gitignore",
+    "properties",
+    "spring-boot-properties",
+    "azcli",
+    "bats"
+  ],
+  "bookmarks.saveBookmarksInProject": true,
+  "bookmarks.keepBookmarksOnLineDelete": false,
+  "bookmarks.useWorkaroundForFormatters": true,
+  "i18n-ally.localesPaths": ["src/locales"],
+  "prettier.singleQuote": true,
+  "prettier.endOfLine": "auto"
+}

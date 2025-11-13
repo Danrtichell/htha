@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    "amatiasq.sort-imports",
+    "dbaeumer.vscode-eslint",
+    "github.vscode-github-actions",
+    "graphql.vscode-graphql-syntax",
+    "graphql.vscode-graphql",
+    "humao.rest-client",
+    "leodevbro.blockman",
+    "mikestead.dotenv",
+    "mongodb.mongodb-vscode",
+    "ms-azuretools.vscode-docker",
+    "ms-playwright.playwright",
+    "Orta.vscode-jest",
+    "redhat.vscode-yaml",
+    "usernamehw.errorlens",
+    "visualstudioexptteam.vscodeintellicode-completions",
+    "visualstudioexptteam.vscodeintellicode",
+    "vsls-contrib.codetour",
+    "xabikos.javascriptsnippets",
+    "yoavbls.pretty-ts-errors",
+    "esbenp.prettier-vscode"
+  ]
+}
